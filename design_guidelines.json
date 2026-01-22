@@ -1,0 +1,122 @@
+{
+  "identity": {
+    "name": "ResolvAI",
+    "aesthetic": "Linear-Style / Vercel-Like",
+    "tone": "Technical, Authoritative, Futuristic, Precision",
+    "theme_mode": "dark"
+  },
+  "typography": {
+    "primary_font": "Inter",
+    "secondary_font": "JetBrains Mono",
+    "weights": {
+      "light": 300,
+      "regular": 400,
+      "medium": 500,
+      "semibold": 600,
+      "bold": 700
+    },
+    "usage": {
+      "headings": "Inter, tracking-tight, font-semibold",
+      "body": "Inter, tracking-normal, text-slate-400",
+      "code": "JetBrains Mono, text-xs"
+    }
+  },
+  "colors": {
+    "palette": {
+      "background": "#030711",
+      "foreground": "#F8FAFC",
+      "card": "#0B101B",
+      "card_foreground": "#F8FAFC",
+      "popover": "#0B101B",
+      "popover_foreground": "#F8FAFC",
+      "primary": "#6366F1",
+      "primary_foreground": "#FFFFFF",
+      "secondary": "#1E293B",
+      "secondary_foreground": "#F8FAFC",
+      "muted": "#1E293B",
+      "muted_foreground": "#94A3B8",
+      "accent": "#1E293B",
+      "accent_foreground": "#F8FAFC",
+      "destructive": "#EF4444",
+      "destructive_foreground": "#FFFFFF",
+      "border": "#1E293B",
+      "input": "#1E293B",
+      "ring": "#6366F1"
+    },
+    "gradients": {
+      "hero_glow": "radial-gradient(circle at center, rgba(99, 102, 241, 0.15) 0%, transparent 70%)",
+      "border_beam": "linear-gradient(to right, transparent, #6366F1, transparent)"
+    }
+  },
+  "layout_strategies": {
+    "landing_page": {
+      "style": "Bento Grid + Tracing Beam",
+      "grid_cols": "grid-cols-1 md:grid-cols-12",
+      "gap": "gap-6 md:gap-8",
+      "hero_section": "Centered, massive typography (text-6xl+), subtle glow background",
+      "features_section": "Bento grid (4x3 layout), glassmorphism cards, 1px borders"
+    },
+    "dashboard": {
+      "style": "High Density Grid",
+      "sidebar": "Fixed width (64px collapsed / 240px expanded), border-r border-border",
+      "header": "Glassmorphism (backdrop-blur-xl), sticky top-0, border-b border-border",
+      "content_area": "p-6 or p-8, max-w-[1600px] mx-auto"
+    }
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-primary hover:bg-primary/90 text-white shadow-[0_0_20px_rgba(99,102,241,0.3)] rounded-md h-10 px-4 py-2 transition-all",
+      "secondary": "bg-secondary hover:bg-secondary/80 text-secondary-foreground border border-border/50 rounded-md h-10 px-4 py-2",
+      "ghost": "hover:bg-accent hover:text-accent-foreground rounded-md"
+    },
+    "cards": {
+      "default": "bg-card border border-border/40 shadow-sm rounded-xl overflow-hidden",
+      "glass": "bg-black/40 backdrop-blur-md border border-white/10 rounded-xl",
+      "interactive": "hover:border-primary/50 transition-colors duration-300 cursor-pointer"
+    },
+    "inputs": {
+      "style": "bg-background border-input focus:ring-2 focus:ring-primary/20 focus:border-primary h-10 rounded-md"
+    }
+  },
+  "visual_enhancers": {
+    "glassmorphism": "backdrop-blur-xl bg-background/70 border-b border-white/5",
+    "borders": "1px solid border-white/10",
+    "shadows": "shadow-[0_8px_30px_rgb(0,0,0,0.12)]",
+    "glows": "Use radial gradients behind key elements (Hero, CTA) to create depth"
+  },
+  "motion": {
+    "library": "framer-motion",
+    "transitions": {
+      "default": "ease-out duration-300",
+      "hover": "ease-in-out duration-200"
+    },
+    "page_load": "initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5 }}"
+  },
+  "image_urls": {
+    "hero_abstract": "https://images.unsplash.com/photo-1737505599162-d9932323a889?crop=entropy&cs=srgb&fm=jpg&q=85",
+    "feature_tech": "https://images.unsplash.com/photo-1675044794023-2c70962f4899?crop=entropy&cs=srgb&fm=jpg&q=85",
+    "developer_setup": "https://images.unsplash.com/photo-1607743386830-f198fbd7f9c4?crop=entropy&cs=srgb&fm=jpg&q=85",
+    "team_avatars": [
+      "https://images.unsplash.com/photo-1590010358311-55d7c0769a3a?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "https://images.unsplash.com/photo-1634836023845-eddbfe9937da?crop=entropy&cs=srgb&fm=jpg&q=85"
+    ]
+  },
+  "instructions_to_main_agent": [
+    "INSTALL: npm install reactflow framer-motion recharts lucide-react clsx tailwind-merge",
+    "SETUP: Ensure tailwind.config.js has the colors defined in this JSON.",
+    "LAYOUT: Use a 'Layout' component wrapper for Dashboard vs Landing pages.",
+    "GRAPH: Use 'reactflow' for the Agent Studio graph visualization. Style the nodes to match the 'Cards' design (dark bg, thin border).",
+    "LOGS: Use a monospace font (JetBrains Mono) for the RAG pipeline logs.",
+    "AUTH: Create a clean, centered card layout for Login/Signup with a subtle background glow.",
+    "CRITICAL: Do not use pure black (#000000) for backgrounds. Use the specified #030711.",
+    "CRITICAL: Ensure all interactive elements have data-testid attributes."
+  ],
+  "universal_guidelines": [
+    "Don't make generic centered layouts.",
+    "Create depth through layered design elements with z-index hierarchy.",
+    "Use glass-morphism effects with backdrop filters (12-24px blur).",
+    "Every interaction needs micro-animations.",
+    "Use 2-3x more spacing than feels comfortable.",
+    "Subtle grain textures and noise overlays are encouraged."
+  ]
+}
