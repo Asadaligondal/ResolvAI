@@ -4,11 +4,14 @@ import "@/index.css";
 import App from "@/App";
 
 // Suppress ResizeObserver loop error (known React Flow issue)
-const originalConsoleError = window.console.error;
-window.console.error = (...args) => {
-    if (args[0]?.includes?.('ResizeObserver loop')) return;
-    originalConsoleError.apply(console, args);
+// This error is benign and doesn't affect functionality
+const resizeObserverErr = (e) => {
+    if (e.message && e.message.includes('ResizeObserver loop')) {
+        e.stopImmediatePropagation();
+    }
 };
+
+window.addEventListener('error', resizeObserverErr);
 
 const root = ReactDOM.createRoot(document.getElementById("root"));
 root.render(
