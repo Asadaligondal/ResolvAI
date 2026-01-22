@@ -318,22 +318,25 @@ const AgentStudioPage = () => {
                     <CardContent className="flex-1 p-0 overflow-hidden">
                         <TabsContent value="graph" className="h-full m-0">
                             <div className="h-full bg-background/50" data-testid="graph-view">
-                                <ReactFlow
-                                    nodes={nodes}
-                                    edges={edges}
-                                    onNodesChange={onNodesChange}
-                                    onEdgesChange={onEdgesChange}
-                                    fitView
-                                    attributionPosition="bottom-left"
-                                    nodesDraggable={false}
-                                    nodesConnectable={false}
-                                    elementsSelectable={false}
-                                    panOnDrag={true}
-                                    zoomOnScroll={true}
-                                >
-                                    <Background color="#1E293B" gap={20} />
-                                    <Controls />
-                                </ReactFlow>
+                                <ReactFlowProvider>
+                                    <ReactFlow
+                                        nodes={nodes}
+                                        edges={edges}
+                                        onNodesChange={onNodesChange}
+                                        onEdgesChange={onEdgesChange}
+                                        fitView
+                                        attributionPosition="bottom-left"
+                                        nodesDraggable={false}
+                                        nodesConnectable={false}
+                                        elementsSelectable={false}
+                                        panOnDrag={true}
+                                        zoomOnScroll={true}
+                                        proOptions={{ hideAttribution: true }}
+                                    >
+                                        <Background color="#1E293B" gap={20} />
+                                        <Controls />
+                                    </ReactFlow>
+                                </ReactFlowProvider>
                             </div>
                         </TabsContent>
 
